@@ -1,3 +1,4 @@
 *.backup
 node_modules/
 *.bak
+uibuilder/.config/telemetry.json
