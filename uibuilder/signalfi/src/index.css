@@ -1,0 +1,243 @@
+/* Load defaults from `<userDir>/node_modules/node-red-contrib-uibuilder/front-end/uib-brand.min.css`
+ * This version auto-adjusts for light/dark browser settings.
+ */
+@import url("../uibuilder/uib-brand.min.css");
+
+body.uib {
+    margin: 0;
+    max-width: none;
+}
+
+.np-wrap {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    padding: 10px;
+}
+
+.np-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.np-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.np-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.np-updated {
+    font-size: 12px;
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.np-pill {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(128, 128, 128, 0.4);
+}
+
+.np-pill-on {
+    background: rgba(60, 170, 90, 0.18);
+    border-color: rgba(60, 170, 90, 0.55);
+}
+
+.np-pill-off {
+    background: rgba(200, 70, 70, 0.15);
+    border-color: rgba(200, 70, 70, 0.5);
+}
+
+.np-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 12px;
+    align-items: start;
+}
+
+.np-card {
+    border: 1px solid rgba(128, 128, 128, 0.35);
+    border-radius: 8px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.np-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+    padding: 9px 10px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+    background: rgba(128, 128, 128, 0.08);
+}
+
+.np-pending {
+    font-size: 11px;
+    font-weight: 400;
+    font-style: italic;
+    opacity: 0.7;
+    margin-left: 6px;
+}
+
+.np-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.np-table th,
+.np-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+    text-align: left;
+    vertical-align: middle;
+}
+
+.np-table th {
+    font-size: 12px;
+    opacity: 0.75;
+    font-weight: 700;
+    background: rgba(128, 128, 128, 0.05);
+}
+
+.np-table tr:last-child td {
+    border-bottom: none;
+}
+
+.np-join,
+.np-number {
+    width: 55px;
+    text-align: center !important;
+    font-weight: 700;
+}
+
+.np-order {
+    width: 120px;
+    text-align: center !important;
+    white-space: nowrap;
+}
+
+.np-node {
+    word-break: break-word;
+}
+
+.np-preset-empty {
+    opacity: 0.45;
+    font-style: italic;
+}
+
+.np-preset-row {
+    cursor: pointer;
+    user-select: none;
+}
+
+.np-preset-row:hover {
+    background: rgba(128, 128, 128, 0.14);
+}
+
+.np-preset-row.active {
+    outline: 2px solid rgba(128, 128, 128, 0.45);
+    outline-offset: -2px;
+    background: rgba(128, 128, 128, 0.18);
+}
+
+.np-node-row.moved {
+    animation: np-flash 1.2s ease-out;
+}
+
+@keyframes np-flash {
+    from { background: rgba(90, 150, 220, 0.35); }
+    to   { background: transparent; }
+}
+
+.np-btn {
+    font: inherit;
+    font-size: 12px;
+    line-height: 1;
+    padding: 4px 7px;
+    margin: 0 1px;
+    min-width: 26px;
+    cursor: pointer;
+    border: 1px solid rgba(128, 128, 128, 0.45);
+    border-radius: 5px;
+    background: rgba(128, 128, 128, 0.1);
+    color: inherit;
+}
+
+.np-btn:hover:not(:disabled) {
+    background: rgba(128, 128, 128, 0.28);
+}
+
+.np-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.np-btn-wide {
+    padding: 4px 12px;
+}
+
+.np-detail {
+    margin-top: 12px;
+}
+
+.np-detail-empty {
+    padding: 12px;
+    opacity: 0.6;
+    font-style: italic;
+}
+
+.np-kv {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.np-kv td {
+    padding: 7px 8px;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
+    vertical-align: top;
+}
+
+.np-kv tr:last-child td {
+    border-bottom: none;
+}
+
+.np-kv-key {
+    width: 115px;
+    font-weight: 700;
+    opacity: 0.8;
+}
+
+.np-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    white-space: pre-wrap;
+    word-break: break-word;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .np-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .np-header {
+        display: block;
+    }
+
+    .np-status {
+        margin-top: 4px;
+    }
+}

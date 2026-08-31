@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="../uibuilder/images/node-blue.ico">
+
+    <title>SignalFi - Nodes &amp; Presets</title>
+    <meta name="description" content="SignalFi nodes and presets monitor with node re-ordering">
+
+    <link type="text/css" rel="stylesheet" href="./index.css" media="all">
+
+    <!-- #region Supporting Scripts. These MUST be in the right order. Note no leading / -->
+    <script defer src="../uibuilder/uibuilder.iife.min.js"></script>
+    <script defer src="./index.js"></script>
+    <!-- #endregion -->
+
+</head><body class="uib">
+
+    <div class="np-wrap">
+
+        <div class="np-header">
+            <h2 class="np-title">Nodes / Presets Monitor</h2>
+            <div class="np-status">
+                <span id="np-conn" class="np-pill np-pill-off">offline</span>
+                <span id="np-updated" class="np-updated"></span>
+                <button id="np-refresh" type="button" class="np-btn np-btn-wide">Refresh</button>
+            </div>
+        </div>
+
+        <div class="np-grid">
+
+            <div class="np-card">
+                <h3>
+                    Nodes
+                    <span id="np-pending" class="np-pending" hidden>saving order&hellip;</span>
+                </h3>
+                <table class="np-table">
+                    <thead>
+                        <tr>
+                            <th class="np-join">Join</th>
+                            <th>Node</th>
+                            <th>Preset</th>
+                            <th class="np-order">Order</th>
+                        </tr>
+                    </thead>
+                    <tbody id="np-nodes-body">
+                        <tr><td colspan="4" class="np-detail-empty">Waiting for data&hellip;</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div>
+                <div class="np-card">
+                    <h3>Presets</h3>
+                    <table class="np-table">
+                        <thead>
+                            <tr>
+                                <th class="np-number">#</th>
+                                <th>Preset Name</th>
+                            </tr>
+                        </thead>
+                        <tbody id="np-presets-body">
+                            <tr><td colspan="2" class="np-detail-empty">Waiting for data&hellip;</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="np-card np-detail">
+                    <h3>Preset Details <span id="np-detail-title"></span></h3>
+                    <div id="np-detail-body">
+                        <div class="np-detail-empty">Click a preset to inspect its full contents.</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body></html>
